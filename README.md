@@ -1,2 +1,0 @@
-# gtassa-data
-Teaching Materials
